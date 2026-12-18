@@ -1,0 +1,14 @@
+{
+  "name": "hyphelper",
+  "owner": {
+    "name": "Friedolin Stockmeier"
+  },
+  "plugins": [
+    {
+      "name": "hyphelper",
+      "source": "./",
+      "description": "HypHelper, Hypothesis Writer: a strict coach for writing A/B test hypotheses with Craig Sullivan's Hypothesis Kit V4.",
+      "version": "1.0.0"
+    }
+  ]
+}

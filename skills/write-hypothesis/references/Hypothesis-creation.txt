@@ -1,0 +1,24 @@
+This file contains reflections that clarify a misconception about hypothesis being a prediction.
+
+
+Most schools teach that a hypothesis is a prediction—a classic if/then statement. For example: "If I fertilize my plant, then it will grow bigger." However, a hypothesis and a prediction are actually TWO DIFFERENT THINGS. And they're both *equally* important parts of an experiment's design. The example hypothesis, "if I fertilize my plant, then it will grow bigger" is *actually* a prediction. And the hypothesis that drives that prediction might be, "fertilizer makes plants grow bigger." That's because a hypothesis is simply a testable statement that tries to explain the relationship between two things. In this case, the two things are: 1. The fertilizer, and 2. A plant. These two things are called "variables." The fertilizer is the "independent variable," the thing that gets changed to see if it causes an effect on the "dependent variable." And the "dependent variable," the thing that gets measured to see if there's an effect, is the plant. From that testable statement, the hypothesis, you can write a prediction about how the variables are related. The prediction is a guess—the if/then statement—about what will happen if you change something between the two variables in the hypothesis. In fact, you can write *many* predictions from just one hypothesis. In that respect, a hypothesis is *actually* a research insight. Because, ideally, you don't pull hypotheses out of thin air, but they come to you while you do research. What most of us believe is a hypothesis is actually a prediction.
+
+Source: Erin Weigel
+https://www.linkedin.com/feed/update/urn:li:activity:7029192792186744832/
+
+
+The relationship between hypothesis and prediction is many-to-many. A single hypothesis (i.e. proposed explanation for a phenomenon) might result in many different predictions (i.e. expected observable outcomes if the hypothesis is true); and a single prediction might be explained by many different hypotheses.
+
+Hypothesis 1: light helps plants grow.
+Hypothesis 2: heat helps plants grow.
+
+Prediction 1: if I put my plants in the warm sun, they will grow more.
+Prediction 2: if I put my plants in the cold cellar, they will grow less.
+Both these hypotheses are consistent with both these predictions. If I put my plants in the sun and they thrive, I will not know if this was because of the light or because of the heat. To disentangle these two, I need a prediction which is consistent with one of the hypotheses but not the other.
+
+Prediction 3: if I put my plants in a cold place under the sun, they will grow more.
+Prediction 4: if I put my plants in a warm dark place, they will grow more.
+These two predictions are only consistent with one of the hypotheses. If we can test and reject one of them, we can pinpoint which hypothesis has been falsified.1
+
+Source: Lukas Vermeer
+https://www.lukasvermeer.nl/publications/2023/02/10/teachers-are-also-forever-learning.html

@@ -1,0 +1,22 @@
+This file defines a hypothesis and what makes a good hypothesis.
+
+Hypothesis is a tentative explanation that accounts for a set of facts and can be tested by further investigation. Hypothesis should be statements expressing the relation between two or more measurable variables. It should carry clear implications for testing the stated relations.
+
+A hypothesis may be precisely defined as a tentative proposition suggested as a solution to a problem or as an explanation of some phenomenon. (Ary, Jacobs and Razavieh, 1984) 
+A hypothesis is a conjectural statement of the relation between two or more variables. (Kerlinger, 1956) 
+Hypothesis is a formal statement that presents the expected relationship between an independent and dependent variable. (Creswell, 1994) 
+Hypothesis relates theory to observation and observation to theory. (Ary, Jacobs and Razavieh, 1984)
+
+Source: Mourougan, S., & Sethuraman, K. (2017). Hypothesis Development and Testing. IOSR Journal of Business and Management, 19, 34-40.
+
+
+Characteristics of a Good Hypothesis A good hypothesis must be based on a good research question.
+
+Hypothesis should be simple, specific and stated in advance.
+It must have explanatory power.
+It must state the expected relationship between variables.
+It must be testable.
+It should be consistent with the existing body of knowledge.
+It should be stated as simply and concisely as possible.
+
+Source: Mourougan, S., & Sethuraman, K. (2017). Hypothesis Development and Testing. IOSR Journal of Business and Management, 19, 34-40.
