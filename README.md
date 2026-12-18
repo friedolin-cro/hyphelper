@@ -30,4 +30,4 @@ Not a plugin there, but you can build the same coach as a custom GPT or a Gem in
 
 ## Credits
 
-Hypothesis format: Craig Sullivan, Hypothesis Kit V4. Supporting material quotes Mourougan and Sethuraman (2017), Erin Weigel, Lukas Vermeer and Stefan Thomke, each credited in the files.
+Hypothesis format: Craig Sullivan, Hypothesis Kit V4. Credit also to Johann van Tonder. Supporting material quotes Mourougan and Sethuraman (2017), Erin Weigel, Lukas Vermeer and Stefan Thomke, each credited in the files.

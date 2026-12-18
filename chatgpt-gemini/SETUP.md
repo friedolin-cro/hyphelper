@@ -40,4 +40,4 @@ Start a new chat and say "Help me develop a hypothesis for an experiment". It sh
 
 ## Credits
 
-Hypothesis format: Craig Sullivan, [Hypothesis Kit V4](https://optimiseordie.medium.com/hypothesis-kit-v4-4a1441f77ddc).
+Hypothesis format: Craig Sullivan, [Hypothesis Kit V4](https://optimiseordie.medium.com/hypothesis-kit-v4-4a1441f77ddc). Credit also to Johann van Tonder.
