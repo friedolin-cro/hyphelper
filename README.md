@@ -17,6 +17,10 @@ Then start it with `/hyphelper:write-hypothesis`, or just say "help me write a h
 
 Download [`write-hypothesis.zip`](https://github.com/friedolin-cro/hyphelper/releases/latest/download/write-hypothesis.zip) and upload it under Settings > Capabilities > Skills.
 
+### ChatGPT or Gemini
+
+Not a plugin there, but you can build the same coach as a custom GPT or a Gem in about five minutes. Follow [chatgpt-gemini/SETUP.md](chatgpt-gemini/SETUP.md).
+
 ## Try saying
 
 - Help me develop a hypothesis for an experiment.

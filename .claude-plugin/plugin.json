@@ -1,6 +1,6 @@
 {
   "name": "hyphelper",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "A strict, step-by-step coach for writing online experimentation hypotheses using Craig Sullivan's Hypothesis Kit V4. It helps you clarify the change, expected behavioural impact, evidence, audience, primary metric, guardrails and business value, without writing the hypothesis for you.",
   "author": {
     "name": "Friedolin Stockmeier"
